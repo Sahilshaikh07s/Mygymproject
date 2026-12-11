@@ -26,7 +26,10 @@ public class signup extends HttpServlet {
         String repass = req.getParameter("repassword");
 
         if (!password.equals(repass)) {
-            out.println("Passwords do not match!");
+        	out.println("<script>");
+			out.println("alert('Please check Re-password');");
+			out.println("window.location='signup.jsp';");
+			out.println("</script>");
             return;
         }
 
@@ -44,10 +47,16 @@ public class signup extends HttpServlet {
 
             ps.executeUpdate();
 
-            out.println("Registration Successful!");
+            res.setContentType("text/html");
+			out.println("<script>");
+			out.println("alert('Sign-Up is successfully complete !');");
+			out.println("window.location='login.jsp';");
+			out.println("</script>");
 
         } catch (Exception e) {
-            out.println("Error: " + e.getMessage());
+
+			
+			out.println("Error: " + e.getMessage());
         }
     }
 }
