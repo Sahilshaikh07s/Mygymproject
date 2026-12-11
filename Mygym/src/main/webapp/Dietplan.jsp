@@ -9,7 +9,7 @@
 </head>
 <body>
 <div class="text">
-<h1 ><i>🏋️‍♂️ Welcome to  Mygym 🏋️‍♂️</i></h1>
+<h1 ><i>Welcome to  Mygym </i></h1>
 <h2><i>Choose one</i></h2>
 
 </div>

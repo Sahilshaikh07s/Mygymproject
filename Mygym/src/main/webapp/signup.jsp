@@ -13,8 +13,8 @@
 <form action="Gym1" method="post" >
 
  <input type="text" name="username" placeholder="username" required>
- <input type="password" name="password" placeholder="password" required>
- <input type="password" name="repassword" placeholder="ReEnter password" required>
+ <input  name="password" placeholder="password" required>
+ <input  name="repassword" placeholder="ReEnter password" required>
  <button>Done</button></form>
  </div>
 </div>

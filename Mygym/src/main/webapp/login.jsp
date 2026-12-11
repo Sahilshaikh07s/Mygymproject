@@ -14,7 +14,7 @@
 <form action="Sahil" method="post"  >
 
  <input type="text" name="usernames" placeholder="username" required>
- <input type="password" name="pass" placeholder="password" required>
+ <input  name="pass" placeholder="password" required>
  <button>Submit</button></form>
  </div>
 </div>
