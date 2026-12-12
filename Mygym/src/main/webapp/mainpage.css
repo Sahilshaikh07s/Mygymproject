@@ -1,53 +1,79 @@
 @charset "UTF-8";
-body,html{
-	
-	padding:0;
-	margin:0;
-	height:100;
-background-image:url(Diet/flag2.jpeg);
-background-size:contain;
-}
-.images-section{
 
-
-
-display:flex;
-
-	
-}
-img{
-	background-size:cover;
-	background-position:center top;
-	height:400px;
-	width:300px;
-	margin:7px ;
-	border-radius:15px;
-	cursor:pointer;
-	
+html, body {
+    padding: 0;
+    margin: 0;
+    min-height: 100%;
+    background-image: url("Diet/flag2.jpeg");
+    background-size: contain;
 }
 
-
-.images1-section{
-
-	
-
-display:flex;
-
-	
+/* Desktop layout - original design */
+.images-section,
+.images1-section {
+    display: flex;
 }
-.images1-section h2{
-	display:flex;
-	
-	justify-content:center;
+
+.images-section img,
+.images1-section img {
+    height: 400px;
+    width: 300px;
+    margin: 7px;
+    border-radius: 15px;
+    cursor: pointer;
 }
-.images-section h2{
-	display:flex;
-	
-	justify-content:center;
-	
+
+.images-section h2,
+.images1-section h2 {
+    display: flex;
+    justify-content: center;
 }
-pre{
-	font-family:simple;
-	color:purple;
-	
+
+pre {
+    font-family: sans-serif;
+    color: purple;
+    white-space: normal;
+}
+
+/* Only Mobile Design */
+@media screen and (max-width: 600px) {
+
+    pre h1 {
+        font-size: 23px;
+        text-align: center;
+        padding: 0 8px;
+    }
+
+    .images-section,
+    .images1-section {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        padding: 5px;
+    }
+
+    .images-section a,
+    .images1-section a {
+        min-width: 0;
+        text-align: center;
+    }
+
+    .images-section img,
+    .images1-section img {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        border-radius: 12px;
+        display: block;
+    }
+
+    .images-section h2,
+    .images1-section h2 {
+        font-size: 16px;
+        justify-content: center;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
 }

@@ -2,7 +2,7 @@
 body,html{
 	padding:0;
 	margin:0;
-	height:100;
+	height:100%;
 }
 
 .image-section{
@@ -89,11 +89,56 @@ body,html{
 margin:7px auto;
  }
  
- 
- 
- 
- 
- 
+/* Mobile responsive - Login and Signup */
+@media screen and (max-width: 600px) {
+
+    html, body {
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+    }
+
+    /* Login background */
+    .image-section {
+        width: 100%;
+        min-height: 100vh;
+        height: auto;
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    /* Signup background */
+    .image1-section {
+        width: 100%;
+        min-height: 100vh;
+        height: auto;
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    /* Login and Signup form */
+    .login-section,
+    .signup-section {
+        width: 85%;
+        max-width: 300px;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .login-section input,
+    .signup-section input {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 8px auto;
+    }
+
+    .login-section button,
+    .signup-section button {
+        width: 60%;
+    }
+}
  
  
  
