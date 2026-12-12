@@ -5,15 +5,23 @@ body,html{
 	height:100%;
 }
 
-.image-section{
-	background-image:url(images/gymphoto.png);
-	background-size:cover;
-	background-position:center top;
-	height:100vh;
-	display:flex;
-	justify-content:center;
-	align-items:center;
+
+    .image-section {
+    background-image: url("images/gymphoto.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: black;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    position: relative;
 }
+
+
  .login-section{
  
  width:300px;
@@ -21,6 +29,9 @@ body,html{
  text-align:center;
  border-radius:15px;
  background:rgba(255,255,255,0);
+ margin: auto;
+    position: relative;
+    z-index: 1;
  
  
  }
@@ -139,6 +150,7 @@ margin:7px auto;
         width: 60%;
     }
 }
+
  
  
  

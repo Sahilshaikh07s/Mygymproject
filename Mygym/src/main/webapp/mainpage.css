@@ -61,7 +61,8 @@ pre {
     .images-section img,
     .images1-section img {
         width: 100%;
-        height: auto;
+        height: 180px;
+        object-fit:cover;
         margin: 0;
         border-radius: 12px;
         display: block;
